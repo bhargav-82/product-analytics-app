@@ -1,0 +1,10 @@
+
+__pycache__/
+*.pyc
+*.pkl
+.env
+.DS_Store
+model.pkl
+results.txt
+optimization_result.txt
+final_result.txt
